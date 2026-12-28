@@ -2,6 +2,8 @@
 
 **A red light routine that does not oversell itself.** A browser extension that runs a weekly red light therapy routine: today's spots on a body map, a timer for each, a check-off when it is done, and an honest label for how strong the evidence is.
 
+<p><img src="preview/body_map.png" width="420" alt="Mito Light: the week at the top and today's spots on a front and back body map, two of them already done"></p>
+
 ## Why I built it
 
 A routine with different body spots, minutes and distances on different days is easy to lose track of. And every guide I found stated the benefits with far more confidence than the studies behind them.
@@ -18,6 +20,8 @@ In my day job I work with AI agents, where a wrong answer costs more than an hon
 
 - **Evidence labels.** Every spot is marked moderate, weak or no evidence, with what the closest human studies actually used. Where nothing is established, it says so.
 - **A position check that stays on your computer.** For face passes the webcam estimates how far your face is from the lamp and whether it is centred, and says which way to move. The face detection model runs in the browser. No video leaves the machine.
+
+<p><img src="preview/evidence.png" width="420" alt="One spot in detail: what to expect with a Moderate evidence label, where the timer length comes from, the timer and the webcam position check"></p>
 
 ## How it works
 
