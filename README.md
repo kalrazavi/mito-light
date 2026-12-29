@@ -60,16 +60,11 @@ Dates are when the change went live. Commit IDs link each entry to the code.
 #### Added
 - Ownership notice in the code and at the bottom of the popup.
 
-### v1.1 · 21 Nov 2026 · Corrections before release
-`404ae1b`
+### v1.0 to v1.1 · 21 Nov 2026
+Commits: `404ae1b`, `433ee0e`
 
 The first public version already carried my corrections from building it:
-
 - **Some spots were set to near-infrared only.** I want red light on the skin as well, so no spot is ever NIR alone: every spot is red, or red plus NIR.
 - **Distances and durations were guesses.** I had the numbers checked against the bulb maker's specs and a deep research pass on the studies, and every spot now carries an evidence label (moderate, weak or none) instead of overselling.
 - **No way to check my position before starting a timer.** Added a webcam position check for face passes: it estimates how far my face is from the lamp and whether it is centred, and says "move closer", "move left" and so on. The face detection runs in the browser and installs nothing else on the computer.
-
-### v1.0 · 21 Nov 2026 · First release
-`404ae1b`, `433ee0e`
-
 - Weekly red light routine: today's spots on a body map, a timer for each that keeps running when the popup is closed, a daily reminder and a year calendar with streaks.
