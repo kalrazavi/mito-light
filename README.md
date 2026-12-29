@@ -1,4 +1,4 @@
-# Mito Light
+# Mito Light: red light therapy routine tracker
 
 **A red light routine that does not oversell itself.** A browser extension that runs a weekly red light therapy routine: today's spots on a body map, a timer for each, a check-off when it is done, and an honest label for how strong the evidence is.
 
@@ -40,6 +40,10 @@ This is a personal routine tracker, not medical advice.
 ## How it was made
 
 I am not a programmer. I designed the routine, set the rule that nothing is worded more strongly than the evidence, and tested it daily. An AI coding assistant (Claude Code) wrote the code.
+
+## About the author
+
+Built by **Ali Razavi**, an AI implementation and customer success specialist working with voice AI and AI agents. More of my apps are on [my GitHub profile](https://github.com/kalrazavi), and you can find me on [LinkedIn](https://www.linkedin.com/in/ali-razavi-k/).
 
 ## Changelog
 Every version of Mito Light and every bug I found and had fixed. Nothing here worked perfectly out of the box: I used it daily, found what was wrong, worked out what it should do instead, and had it fixed. Each fix lists what I noticed, why it happened, and what changed.
